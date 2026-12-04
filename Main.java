@@ -101,7 +101,7 @@ public class Main {
 
     private static int readInt(Scanner scanner) {
         while (!scanner.hasNextInt()) {
-            System.out.print("Please enter a valid number: ");
+            System.out.print("Could Please enter a valid number: ");
             scanner.next();
         }
         return scanner.nextInt();
